@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+llama-index==0.12.22
+llama-index-embeddings-text-embeddings-inference==0.3.2
+jinja2
+requests
